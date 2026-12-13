@@ -20,6 +20,7 @@ export const FR_VERS_EN: Record<string, string> = {
   "/developpement-local-tchad": "/en/local-development-chad",
   "/territoire/mairie": "/en/town-hall",
   "/transparence/auto-evaluation": "/en/self-assessment",
+  "/bailleurs/dossier-partenaire": "/en/partner-dossier",
 };
 
 export const EN_VERS_FR: Record<string, string> = Object.fromEntries(Object.entries(FR_VERS_EN).map(([fr, en]) => [en, fr]));

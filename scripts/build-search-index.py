@@ -160,6 +160,9 @@ PAGES_SITE.append({"t": "Programmes des bailleurs au Tchad, et où nous nous rac
 PAGES_SITE.append({"t": "Secteurs d’intervention : WASH, santé, nutrition, urgences…", "r": "/secteurs", "k": "Page",
      "d": "Les vingt-deux thématiques dans la langue des ONG de développement et d’aide : dix-sept secteurs, leurs clusters, codes CAD et ODD, ce qui est fait et ce qui n’est qu’une piste.",
      "x": "secteurs secteur d’intervention WASH EAH eau assainissement hygiène santé nutrition éducation sécurité alimentaire FSL moyens d’existence livelihoods relief urgence humanitaire DRR RRC réduction des risques catastrophe protection enfance VBG gouvernance paix genre climat infrastructures ICT4D numérique culture diaspora cluster IASC CAD OCDE ODD bailleur ONG partenaire abris CCCM"})
+PAGES_SITE.append({"t": "Partner dossier (in English)", "r": "/en/partner-dossier", "k": "In English",
+     "d": "Documents to download and the status of each item a donor asks for.",
+     "x": "English partner dossier donors due diligence statutes authorisation bank account integrity policies documents"})
 PAGES_SITE.append({"t": "Self-assessment against NGO accountability standards (in English)", "r": "/en/self-assessment", "k": "In English",
      "d": "Dated grid against the Core Humanitarian Standard and the Global Standard for CSO Accountability, criterion by criterion.",
      "x": "English self-assessment accountability transparency CHS Core Humanitarian Standard Global Standard CSO governance finances integrity safeguarding NGO"})

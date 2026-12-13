@@ -39,6 +39,7 @@ EYEBROWS = {
     "/en/local-development-chad": "Local development in Chad",
     "/en/town-hall": "Territory · the town hall",
     "/en/self-assessment": "Accountability · self-assessment",
+    "/en/partner-dossier": "Donors · partner dossier",
     "/en/subsoil": "Territory · subsoil & natural resources",
     "/en/commune": "Territory · the commune",
     "/territoire/gouvernance-locale": "Territoire · gouvernance locale",
