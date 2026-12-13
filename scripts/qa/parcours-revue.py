@@ -18,9 +18,11 @@ with sync_playwright() as p:
     expect(page.locator('#postes-ouverts')).not_to_have_attribute('open', '')
     page.locator('nav.participer-choix a[href="#postes-ouverts"]').click()
     expect(page.locator('#postes-ouverts')).to_have_attribute('open', '')
-    candidate = page.locator('#postes-ouverts a[href*="theme=07"][href*="coordo=1"]').first
+    # premier poste ouvert, quel qu'il soit : une nomination ne doit pas casser le test (07 pourvue le 18/10/2026)
+    candidate = page.locator('#postes-ouverts a[href*="theme="][href*="coordo=1"]').first
+    numero = re.search(r'theme=(\d+)', candidate.get_attribute('href')).group(1)
     candidate.click()
-    expect(page.locator('form[name="contact"] select[name="pole"]')).to_have_value(re.compile(r'^07\.'))
+    expect(page.locator('form[name="contact"] select[name="pole"]')).to_have_value(re.compile(rf'^{numero}\.'))
     expect(page.locator('input[name="candidature_coordo"]')).to_be_checked()
     expect(page.locator('form[name="contact"]')).to_be_visible()
     page.goto(base + '/participer#newsletter', wait_until='networkidle')
