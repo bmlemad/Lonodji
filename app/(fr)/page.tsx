@@ -108,7 +108,7 @@ export default function Home() {
       <section className="acc-section acc-comptes impact" aria-labelledby="comptes-title">
         <div className="acc-tete"><h2 id="comptes-title">Déjà réalisé.</h2><p>Ce que l’association a produit depuis sa réactivation : dossiers, plaidoyers, carte, documents, coordinations. Les résultats pour les habitants s’ajouteront ici quand ils seront confirmés, avec leur date et leur preuve. Relevé du {genereLe}.</p></div>
         <AccueilIndicateurs donnees={indicateurs} />
-        <p className="acc-liens acc-liens--clair"><Link href="/impact">Consulter le suivi complet et ses sources</Link><Link href="/temoignages">Les témoignages</Link><Link href="/transparence">Notre redevabilité</Link><Link href="/transparence/decisions">Les décisions du bureau</Link></p>
+        <p className="acc-liens acc-liens--clair"><Link href="/realisations">Nos réalisations, mois par mois</Link><Link href="/impact">Consulter le suivi complet et ses sources</Link><Link href="/temoignages">Les témoignages</Link><Link href="/transparence">Notre redevabilité</Link><Link href="/transparence/decisions">Les décisions du bureau</Link></p>
       </section>
 
       <section className="acc-section acc-agir" aria-labelledby="contribuer-title">

@@ -184,6 +184,12 @@ PAGES_SITE.append({"t": "Lonodji, le magazine trimestriel d’ADEB LONODJI", "r"
 PAGES_SITE.append({"t": "La lettre d’information : chaque mois, publié, décidé, ouvert", "r": "/lettre", "k": "Page",
      "d": "Les numéros de la lettre d’ADEB LONODJI, à lire en ligne ou à transmettre en PDF sur WhatsApp ; l’abonnement par e-mail ; la règle de la lettre.",
      "x": "lettre d’information newsletter infolettre numéros abonnement s’abonner e-mail mensuelle PDF WhatsApp transmettre publié décidé ouvert archive"})
+PAGES_SITE.append({"t": "Nos réalisations", "r": "/realisations", "k": "Page",
+     "d": "Ce que l’association a fait depuis sa réactivation, mois par mois, avec la source.",
+     "x": "réalisations réalisé fait chronologie bilan décisions nominations publications preuves"})
+PAGES_SITE.append({"t": "Dossier partenaire", "r": "/bailleurs/dossier-partenaire", "k": "Page",
+     "d": "Documents à télécharger et état des pièces qu’un bailleur demande.",
+     "x": "dossier partenaire bailleurs due diligence statuts autorisation récépissé compte bancaire politiques intégrité documents télécharger"})
 PAGES_SITE.append({"t": "Plan d’action par pilier", "r": "/programmes/plan-d-action", "k": "Page",
      "d": "Chaque action avec son état, sa prochaine étape, son responsable et son échéance.",
      "x": "plan d action actions piliers plaidoyers projets responsable échéance prochaine étape suivi ONG cadre logique"})
