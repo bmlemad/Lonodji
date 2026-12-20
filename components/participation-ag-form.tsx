@@ -52,7 +52,7 @@ export default function ParticipationAgForm({ whatsapp }: { whatsapp: string }) 
             {MODES.map((m) => <option key={m}>{m}</option>)}
           </select>
         </div>
-        {mode === MODES[1] ? <div className="field"><label htmlFor="ag-mandataire">À qui pensez-vous donner procuration ?</label><input id="ag-mandataire" name="mandataire" type="text" /><span className="hint">Le modèle de procuration sera publié par le bureau avec la convocation.</span></div> : null}
+        {mode === MODES[1] ? <div className="field"><label htmlFor="ag-mandataire">À qui pensez-vous donner procuration ?</label><input id="ag-mandataire" name="mandataire" type="text" /><span className="hint">Imprimez le <a href="/organisation/procuration-ag-2027.pdf" download>modèle de procuration</a>, signez-le et confiez-le à votre mandataire.</span></div> : null}
         <div className="field"><label htmlFor="ag-question">Une question ou un point que vous souhaitez voir abordé</label><textarea id="ag-question" name="question" rows={3} /></div>
       </fieldset>
       <fieldset>

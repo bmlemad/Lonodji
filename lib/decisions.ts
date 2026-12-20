@@ -42,6 +42,13 @@ export const DECISIONS: Decision[] = [
     instance: "Bureau exécutif (communiquée à l’animation du site le 18 octobre 2026)",
   },
   {
+    id: "2026-43", date: "2026-12-20", type: "publication",
+    titre: "Modèle de procuration pour l’assemblée générale du 30 janvier 2027",
+    texte: "Le modèle de procuration est publié : un membre qui ne peut pas venir le signe et le confie à un autre membre, qui le remet à l’accueil le jour de l’assemblée.",
+    sources: [{ label: "Modèle de procuration (PDF)", href: "/organisation/procuration-ag-2027.pdf" }, { label: "Assemblée générale 2027", href: "/association/assemblee-generale-2027#documents" }],
+    instance: "Validé le 20 décembre 2026 (communiqué à l’animation du site)",
+  },
+  {
     id: "2026-42", date: "2026-12-20", type: "annonce",
     titre: "Assemblée générale de relance : au CFOD, à N’Djamena, de 10 h 30 à 12 h 30",
     texte: "L’assemblée générale de relance du samedi 30 janvier 2027 se tiendra au CFOD, à N’Djamena, de 10 h 30 à 12 h 30. Les membres peuvent annoncer dès maintenant leur présence ou leur procuration sur la page de l’assemblée.",

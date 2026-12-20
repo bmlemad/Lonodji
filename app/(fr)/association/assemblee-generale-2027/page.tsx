@@ -56,13 +56,13 @@ export default function AssembleeGenerale() {
         <SectionHead eyebrow="À lire avant" title="Les documents," em="publiés et à venir." />
         <div className="link-list">
           <a href="/organisation/compte-rendu-bureau-2026-09-18.pdf" download><small>PDF · publié</small><strong>Compte rendu du bureau du 18 septembre 2026</strong><span>Vision, mission, valeurs, axes et chronogramme de la relance</span></a>
+          <a href="/organisation/procuration-ag-2027.pdf" download><small>PDF · à imprimer</small><strong>Modèle de procuration</strong><span>Si vous ne pouvez pas venir : à signer et à confier à un autre membre</span></a>
           <a href="/organisation/architecture-institutionnelle-adeb-lonodji.pdf" download><small>PDF · publié</small><strong>Architecture institutionnelle</strong><span>Six piliers, vingt-deux thématiques, rôles</span></a>
           <Link href="/realisations"><small>Page · publiée</small><strong>Nos réalisations depuis la relance</strong><span>Le bilan, mois par mois, avec les sources</span></Link>
         </div>
         <ul className="liste-a-venir">
           <li><b>Convocation et ordre du jour officiel</b> : à publier par le bureau exécutif (lieu et heure annoncés le 20 décembre 2026).</li>
           <li><b>Projets de statuts et de règlement intérieur</b> : à publier avant l’assemblée, pour que chacun puisse les lire et les commenter.</li>
-          <li><b>Modèle de procuration</b> : publié avec la convocation.</li>
         </ul>
         {annonce?.suite ? <p className="form-note">Registre des décisions, <Link href={`/transparence/decisions#${annonce.id}`}>entrée {annonce.id}</Link> : « {annonce.suite} »</p> : null}
       </section>
