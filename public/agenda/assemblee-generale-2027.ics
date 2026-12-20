@@ -3,11 +3,13 @@ VERSION:2.0
 PRODID:-//ADEB LONODJI//lonodji.org//FR
 BEGIN:VEVENT
 UID:ag-relance-2027@lonodji.org
+SEQUENCE:1
 DTSTAMP:20261220T080000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART:20270130T093000Z
+DTEND:20270130T113000Z
 SUMMARY:Assemblée générale de relance d’ADEB LONODJI
-DESCRIPTION:Lieu et heure communiqués ultérieurement. https://lonodji.org/association/assemblee-generale-2027
+LOCATION:CFOD\, N’Djamena\, Tchad
+DESCRIPTION:De 10 h 30 à 12 h 30 (heure de N’Djamena). https://lonodji.org/association/assemblee-generale-2027
 URL:https://lonodji.org/association/assemblee-generale-2027
 END:VEVENT
 END:VCALENDAR

@@ -29,7 +29,7 @@ export default function ParticipationAgForm({ whatsapp }: { whatsapp: string }) 
     }
   }
 
-  if (etat === "ok") return <RetourFormulaire className="form-note form-success" role="status">Merci : votre réponse est enregistrée. Vous recevrez la convocation, le lieu et l’heure dès que le bureau les aura arrêtés.</RetourFormulaire>;
+  if (etat === "ok") return <RetourFormulaire className="form-note form-success" role="status">Merci : votre réponse est enregistrée. Rendez-vous le samedi 30 janvier 2027 au CFOD, à N’Djamena, à 10 h 30 ; vous recevrez la convocation dès qu’elle sera publiée.</RetourFormulaire>;
 
   return (
     <form ref={form} action={FORMULAIRES_URL} id="formulaire-participation-ag" method="POST" name="participation-ag" onSubmit={envoyer}>

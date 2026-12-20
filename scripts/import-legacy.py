@@ -807,6 +807,13 @@ UPDATES = [
     # Journal des corrections : l'entrée du 23/09 reste telle quelle ; une mise à jour datée la complète.
     ("<p><strong>Comment nous nous en sommes aperçus\u00a0:</strong> un audit complet du site, le 23 septembre, qui a interrogé le registre du .org et l’annuaire RDAP, sans réponse pour lonodji.org, puis relu la notice à la lumière des formulaires réellement en service.</p>",
      "<p><strong>Comment nous nous en sommes aperçus\u00a0:</strong> un audit complet du site, le 23 septembre, qui a interrogé le registre du .org et l’annuaire RDAP, sans réponse pour lonodji.org, puis relu la notice à la lumière des formulaires réellement en service.</p>\n<p><strong>Mise à jour du 28 septembre 2026\u00a0:</strong> le nom de domaine lonodji.org a depuis été enregistré et héberge le site depuis le 27 septembre. Les adresses électroniques restent à créer\u00a0; le formulaire et WhatsApp demeurent les deux voies sûres.</p>"),
+    # 20/12/2026 : vingt-troisième formulaire, la participation à l'assemblée générale (/association/assemblee-generale-2027)
+    ('Le site compte vingt-deux formulaires',
+     'Le site compte vingt-trois formulaires'),
+    ('aria-label="Les vingt-deux formulaires du site et le sort de vos données"',
+     'aria-label="Les vingt-trois formulaires du site et le sort de vos données"'),
+    ('avec votre nom seulement si vous l’acceptez</td><td>Pas encore fixée\xa0: vous pouvez demander à tout moment que ces données soient effacées</td></tr></tbody>',
+     'avec votre nom seulement si vous l’acceptez</td><td>Pas encore fixée\xa0: vous pouvez demander à tout moment que ces données soient effacées</td></tr><tr><th scope="row"><a href="/association/assemblee-generale-2027">Participation à l’assemblée générale</a><span class="notice-page">Assemblée générale 2027</span></th><td>Nom, ville et pays, contact, présence, procuration ou empêchement, nom du mandataire envisagé, question</td><td>Préparer l’assemblée générale de relance (salle, quorum, procurations) ; consulté par le bureau, jamais publié</td><td>Jusqu’à la clôture de l’assemblée générale et de son procès-verbal, puis effacées</td></tr></tbody>'),
 ]
 
 

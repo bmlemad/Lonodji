@@ -42,6 +42,14 @@ export const DECISIONS: Decision[] = [
     instance: "Bureau exécutif (communiquée à l’animation du site le 18 octobre 2026)",
   },
   {
+    id: "2026-42", date: "2026-12-20", type: "annonce",
+    titre: "Assemblée générale de relance : au CFOD, à N’Djamena, de 10 h 30 à 12 h 30",
+    texte: "L’assemblée générale de relance du samedi 30 janvier 2027 se tiendra au CFOD, à N’Djamena, de 10 h 30 à 12 h 30. Les membres peuvent annoncer dès maintenant leur présence ou leur procuration sur la page de l’assemblée.",
+    sources: [{ label: "Assemblée générale 2027", href: "/association/assemblee-generale-2027" }, { label: "Annonce de la date (2026-40)", href: "/transparence/decisions#2026-40" }],
+    suite: "Ordre du jour, convocation, projets de statuts et de règlement intérieur, modèle de procuration à publier avant l’assemblée.",
+    instance: "Bureau exécutif (lieu et heure communiqués à l’animation du site le 20 décembre 2026)",
+  },
+  {
     id: "2026-40", date: "2026-10-18", type: "annonce",
     titre: "Assemblée générale de relance : samedi 30 janvier 2027",
     texte: "L’assemblée générale de relance de l’association est prévue le samedi 30 janvier 2027. Elle était attendue au plus tard le 17 décembre 2026 par le chronogramme indicatif du 18 septembre (phase 3) ; la date est désormais arrêtée ; le lieu et l’heure seront communiqués ultérieurement. C’est l’assemblée qui doit adopter les nouveaux statuts et le règlement intérieur, se prononcer sur la transformation en ODEB LONODJI et renouveler ou confirmer les organes de gouvernance.",
