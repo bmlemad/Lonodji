@@ -2685,3 +2685,6 @@ html.nav-compact .nav{ top:calc(8px + var(--safe-top)); }
 .liste-a-venir{ margin:20px 0 0; padding-left:1.2em; color:var(--muted) }
 .liste-a-venir li{ margin:6px 0 }
 .liste-a-venir b{ color:var(--deep) }
+
+/* Magazine : téléchargement visible dès l’arrivée (20/12/2026) */
+.mag-raccourci{ padding-top:0 !important; border-top:0 !important }

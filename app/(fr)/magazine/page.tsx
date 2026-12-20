@@ -31,6 +31,13 @@ export default function MagazinePage() {
       />
 
       {dernier ? (
+        <section className="hub-section mag-raccourci" aria-label="Télécharger le dernier numéro"><div className="section-actions" style={{ justifyContent: "flex-start" }}>
+          <a className="button primary" href={dernier.pdf} download>Télécharger le n° {dernier.numero} · PDF, {dernier.taille} <span aria-hidden="true">↓</span></a>
+          <a className="button secondary" href="#dernier-numero">Voir la couverture et le sommaire <span aria-hidden="true">↓</span></a>
+        </div></section>
+      ) : null}
+
+      {dernier ? (
         <section className="hub-section" id="dernier-numero">
           <SectionHead eyebrow={`N° ${dernier.numero} · ${dernier.periode}`} title={dernier.titre.includes(", ") ? dernier.titre.split(", ")[0] + "," : dernier.titre} em={dernier.titre.includes(", ") ? dernier.titre.split(", ").slice(1).join(", ") + "." : undefined} text={dernier.chapo} />
           <div className="mag-numero">
