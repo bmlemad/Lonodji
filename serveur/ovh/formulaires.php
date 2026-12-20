@@ -16,7 +16,7 @@ declare(strict_types=1);
 
 const FORMULAIRES = [
   'contact', 'demande-mise-a-jour', 'depot-document', 'diaspora-competences', 'handicap', 'intention-adhesion',
-  'lettre-info', 'lettre-info-pied', 'lieu-sacre', 'message-en', 'mesure-debit', 'mot-nangnda', 'plainte',
+  'lettre-info', 'lettre-info-pied', 'lieu-sacre', 'message-en', 'mesure-debit', 'mot-nangnda', 'participation-ag', 'plainte',
   'promesse-contribution', 'proposition-article', 'proposition-projet', 'recensement-membres', 'signalement-besoin',
   'soutien-plaidoyer', 'temoignage', 'temoignage-lignee', 'veuves',
 ];

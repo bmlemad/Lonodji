@@ -2678,3 +2678,10 @@ html.nav-compact .nav{ top:calc(8px + var(--safe-top)); }
 .acc-don .acc-bouton{ margin:8px 0; }
 .acc-pays .acc-devise{ color:var(--muted); border-top-color:var(--line); }
 .acc-don .acc-bouton--plein{ background:var(--acc-citron); border-color:var(--acc-citron); color:var(--deep); text-decoration:none; }
+
+/* Assemblée générale 2027 (20/12/2026) : compte à rebours et pièces à venir */
+.compte-rebours{ font-family:var(--font-playfair), Georgia, serif; font-size:clamp(1.6rem, 4vw, 2.4rem); margin:0 0 16px; color:var(--deep) }
+.compte-rebours strong{ color:var(--accent) }
+.liste-a-venir{ margin:20px 0 0; padding-left:1.2em; color:var(--muted) }
+.liste-a-venir li{ margin:6px 0 }
+.liste-a-venir b{ color:var(--deep) }

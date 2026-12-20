@@ -618,6 +618,10 @@ def journal_categories(soup_news: BeautifulSoup) -> tuple:
 # que public/__forms.html le garde à chaque import. Les cases à cocher ont chacune
 # leur nom (domaine-*, offre-*) : Netlify ne fusionne pas les valeurs multiples.
 FORMULAIRES_SITE = {
+    # 20/12/2026 : annonce de participation à l'assemblée générale de relance (/association/assemblee-generale-2027)
+    "participation-ag": (
+        '<form name="participation-ag"><input type="hidden" name="_honey"><input type="text" name="nom"><input type="text" name="ville"><input type="text" name="contact"><select name="participation"><option value="">Choisir</option><option value="Je serai présent·e">Je serai présent·e</option><option value="Je donnerai procuration à un autre membre">Je donnerai procuration à un autre membre</option><option value="Je ne pourrai pas venir">Je ne pourrai pas venir</option></select><input type="text" name="mandataire"><textarea name="question"></textarea><input type="checkbox" name="consentement"></form>'
+    ),
     # 02/10/2026 : demande de mise à jour du site (/participer/mise-a-jour), lien dans le pied de chaque page
     "demande-mise-a-jour": (
         '<form name="demande-mise-a-jour"><input type="hidden" name="_honey"><input type="text" name="page">'

@@ -40,6 +40,7 @@ RELEVE = {
         "signalement-besoin": {"envois": 0},
         "soutien-plaidoyer": {"envois": 0},
         "promesse-contribution": {"envois": 0},
+        "participation-ag": {"envois": 0},
         "proposition-article": {"envois": 0},
         "lettre-info": {"envois": 0},
         "temoignage-lignee": {"envois": 0},

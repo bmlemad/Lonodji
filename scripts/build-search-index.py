@@ -187,6 +187,9 @@ PAGES_SITE.append({"t": "Lonodji, le magazine trimestriel d’ADEB LONODJI", "r"
 PAGES_SITE.append({"t": "La lettre d’information : chaque mois, publié, décidé, ouvert", "r": "/lettre", "k": "Page",
      "d": "Les numéros de la lettre d’ADEB LONODJI, à lire en ligne ou à transmettre en PDF sur WhatsApp ; l’abonnement par e-mail ; la règle de la lettre.",
      "x": "lettre d’information newsletter infolettre numéros abonnement s’abonner e-mail mensuelle PDF WhatsApp transmettre publié décidé ouvert archive"})
+PAGES_SITE.append({"t": "Assemblée générale de relance, 30 janvier 2027", "r": "/association/assemblee-generale-2027", "k": "Page",
+     "d": "Ce qui sera soumis, les documents, et le formulaire pour annoncer sa présence ou sa procuration.",
+     "x": "assemblée générale AG relance 30 janvier 2027 convocation procuration ordre du jour statuts règlement intérieur quorum vote"})
 PAGES_SITE.append({"t": "Nos réalisations", "r": "/realisations", "k": "Page",
      "d": "Ce que l’association a fait depuis sa réactivation, mois par mois, avec la source.",
      "x": "réalisations réalisé fait chronologie bilan décisions nominations publications preuves"})
