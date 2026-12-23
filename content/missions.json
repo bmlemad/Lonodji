@@ -1,5 +1,5 @@
 {
- "genere": "2026-10-06",
+ "genere": "2026-12-23",
  "recueil": "/missions/fiches-de-mission-adeb-lonodji.pdf",
  "directions": [
   {
@@ -154,8 +154,8 @@
    "nom": "Eau, assainissement et hygiène (WASH)",
    "pole": "III",
    "poleNom": "Services essentiels et développement territorial",
-   "pourvue": false,
-   "qui": "à pourvoir",
+   "pourvue": true,
+   "qui": "Ngarmadji Mastog",
    "pdf": "/missions/fiche-mission-coordination-eau-energie-connectivite.pdf"
   },
   {

@@ -1,5 +1,5 @@
 {
- "genere": "2026-09-29",
+ "genere": "2026-12-23",
  "lettres": [
   {
    "slug": "2026-09-21-lettre-information-01",
@@ -22,6 +22,17 @@
    "resume": "Un numéro hors du rythme mensuel, parce que le 28 septembre a beaucoup ouvert : la réflexion ODEB LONODJI pour les quarante ans des fondations, onze coordinations confiées, neuf modules nouveaux sur le site — et la…",
    "pdf": "/lettres/lettre-2026-09-28-lettre-information-02.pdf",
    "lecture": "3 min de lecture"
+  },
+  {
+   "slug": "2026-12-23-lettre-information-3-decembre-2026",
+   "route": "/journal/2026-12-23-lettre-information-3-decembre-2026",
+   "titre": "Lettre d’information n° 3 — décembre 2026",
+   "date": "2026-12-23",
+   "dateLabel": "23 décembre 2026",
+   "numero": 3,
+   "resume": "La lettre reprend après une pause d’octobre à novembre : l’assemblée générale de relance est fixée au samedi 30 janvier 2027 au CFOD, le bilan 2026 est publié, et chaque mois de 2027 aura son débat de développement.",
+   "pdf": "/lettres/lettre-2026-12-23-lettre-information-3-decembre-2026.pdf",
+   "lecture": "2 min de lecture"
   }
  ]
 }

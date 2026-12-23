@@ -1,0 +1,43 @@
+{
+ "legacy": "",
+ "source": "redaction",
+ "lang": "fr",
+ "documentTitle": "Lettre d’information n° 3 — décembre 2026 — ADEB LONODJI",
+ "description": "La lettre reprend après une pause d’octobre à novembre : l’assemblée générale de relance est fixée au samedi 30 janvier 2027 au CFOD, le bilan 2026 est…",
+ "title": "Lettre d’information n° 3 — décembre 2026",
+ "eyebrow": "Lettre d’information",
+ "lede": "La lettre reprend après une pause d’octobre à novembre : l’assemblée générale de relance est fixée au samedi 30 janvier 2027 au CFOD, le bilan 2026 est publié, et chaque mois de 2027 aura son débat de développement.",
+ "pills": [
+  "2 min de lecture",
+  "461 mots"
+ ],
+ "kicker": "23 décembre 2026",
+ "crumbs": [
+  "Accueil",
+  "Actualités"
+ ],
+ "parent": "Actualités",
+ "date": "2026-12-23",
+ "dateLabel": "23 décembre 2026",
+ "readTime": "2 min de lecture",
+ "byline": "Rédaction ADEB LONODJI",
+ "tag": "Lettre d’information",
+ "sections": [
+  {
+   "id": "",
+   "alt": false,
+   "cls": "prose",
+   "tag": "section",
+   "html": "<p>La lettre paraît chaque mois et ne dit qu’une chose : ce que l’association a publié, décidé ou ouvert depuis le numéro précédent (n° 2, 28 septembre 2026). Elle n’a pas paru en octobre ni en novembre : ce numéro couvre ces trois mois, et nous le disons.</p>\n<h2>Ce qui a été décidé</h2>\n<p>Toutes les entrées sont au <a href=\"https://lonodji.org/transparence/decisions\" rel=\"noopener\">registre des décisions</a>, avec leur source.</p>\n<ul><li><strong>1er octobre</strong> : le bureau adopte l’organisation en six pôles et vingt-deux thématiques, un plan annuel pour chacune des sept thématiques prioritaires, et la procédure d’élection des vice-présidences.</li><li><strong>6 octobre</strong> : les pôles deviennent six piliers stratégiques (<a href=\"https://lonodji.org/association/architecture\" rel=\"noopener\">architecture institutionnelle</a>).</li><li><strong>18 octobre</strong> : l’assemblée générale de relance est annoncée pour le samedi 30 janvier 2027 ; la coordination de la thématique 07, Eau, assainissement et hygiène, est confiée à Ngarmadji Mastog.</li><li><strong>22 octobre</strong> : le collège a voté pour les vice-présidences des piliers III à VI ; les résultats seront publiés avec le procès-verbal signé.</li><li><strong>20 décembre</strong> : l’assemblée générale se tiendra au CFOD, à N’Djamena, de 10 h 30 à 12 h 30 ; le <a href=\"https://lonodji.org/organisation/procuration-ag-2027.pdf\" rel=\"noopener\">modèle de procuration</a> est publié.</li></ul>\n<h2>Ce qui a été publié</h2>\n<h3>Gouvernance &amp; plaidoyer</h3>\n<ul><li><a href=\"https://lonodji.org/journal/2026-12-23-bilan-2026-relance\" rel=\"noopener\">Bilan 2026 : de la relance à l’assemblée générale</a> (23 décembre 2026) — En un peu plus de trois mois, ADEB LONODJI s’est réorganisée, a publié ses plaidoyers et fixé son assemblée générale de relance au 30 janvier 2027. Ce qui est fait, ce qui ne l’est pas encore, et ce qui attend…</li></ul>\n<h2>Ce qui est ouvert</h2>\n<ul><li>Vice-présidences de pôle à pourvoir, par élection : pôle III (Services essentiels et développement territorial), pôle IV (Économie inclusive et prospérité locale), pôle V (Environnement, climat et résilience), pôle VI (Gouvernance, paix et partenariats) — <a href=\"https://lonodji.org/programmes/fiches-de-mission\" rel=\"noopener\">les fiches de mission</a>.</li><li>Coordinations à pourvoir : 22 Sport, culture et loisirs, 08 Transport et développement urbain, 21 Énergie durable, 06 Environnement, climat et ressources naturelles, 20 Réduction des risques de catastrophe et urgences — <a href=\"https://lonodji.org/participer?coordo=1#contact\" rel=\"noopener\">candidater</a>.</li></ul>\n<h2>Les chiffres du mois</h2>\n<ul><li>48 articles publiés au journal depuis le 11 septembre 2026 ;</li><li>17 coordinations pourvues sur 22, 2 cellule sur 2 ;</li><li>8 plaidoyers publiés, 0 transmis, 0 réponse(s) ;</li><li>12 problématiques documentées sur 34, 7 chantiers prioritaires ;</li><li>965 localités nommées sur 14 unités ;</li><li>24 corrections publiées et datées.</li></ul>\n<p>Chiffres du tableau de bord (https://lonodji.org/impact) au 23 décembre 2026, à rafraîchir le jour de la parution (python3 scripts/build-indicateurs.py).</p>\n<h2>Le mois prochain</h2>\n<ul><li><strong>1er janvier 2027</strong> : premier <a href=\"https://lonodji.org/debats\" rel=\"noopener\">débat du mois</a>, « Quelle gouvernance pour l’association ? », et parution prévue du magazine Lonodji n° 2.</li><li><strong>Samedi 30 janvier 2027, 10 h 30, CFOD (N’Djamena)</strong> : <a href=\"https://lonodji.org/association/assemblee-generale-2027\" rel=\"noopener\">assemblée générale de relance</a>. Annoncez votre présence ou votre procuration.</li></ul>\n<p>Pour s’abonner ou lire les numéros précédents : https://lonodji.org/lettre. Écrire à l’association : https://lonodji.org/participer.</p>"
+  }
+ ],
+ "words": 461,
+ "forms": [],
+ "hasMap": false,
+ "scripts": [],
+ "rootAttrs": {},
+ "slug": "2026-12-23-lettre-information-3-decembre-2026",
+ "route": "/journal/2026-12-23-lettre-information-3-decembre-2026",
+ "category": "lettre",
+ "summary": "La lettre reprend après une pause d’octobre à novembre : l’assemblée générale de relance est fixée au samedi 30 janvier 2027 au CFOD, le bilan 2026 est publié, et chaque mois de 2027 aura son débat de développement."
+}
