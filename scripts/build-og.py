@@ -64,6 +64,7 @@ EYEBROWS = {
     "/programmes/plan-d-action": "Programmes · plan d’action",
     "/realisations": "Association · nos réalisations",
     "/association/assemblee-generale-2027": "Assemblée générale · 30 janvier 2027",
+    "/debats": "Participer · le débat du mois",
     "/bailleurs/dossier-partenaire": "Bailleurs · dossier partenaire",
     "/transparence/auto-evaluation": "Redevabilité · auto-évaluation",
     "/archives": "Archives du site",

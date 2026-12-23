@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-23T21:03:11Z",
+ "genere": "2026-12-23T21:14:18Z",
  "contenu": {
   "plaidoyers": {
    "publies": 8,
@@ -113,6 +113,9 @@
     "envois": 0
    },
    "participation-ag": {
+    "envois": 0
+   },
+   "contribution-debat": {
     "envois": 0
    },
    "proposition-article": {

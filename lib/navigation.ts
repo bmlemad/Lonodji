@@ -59,6 +59,7 @@ export const NAVIGATION: NavEntree[] = [
         { label: "Plan d’action", href: "/programmes/plan-d-action", note: "Chaque action, son état, son responsable" },
         { label: "Nos réalisations", href: "/realisations", note: "Ce qui est fait, mois par mois" },
         { label: "Assemblée générale 2027", href: "/association/assemblee-generale-2027", note: "Samedi 30 janvier : annoncez votre présence" },
+        { label: "Le débat du mois", href: "/debats", note: "Un thème de développement par mois" },
         { label: "Secteurs d’intervention", href: "/secteurs", note: "Les mêmes thématiques, en langue ONG" },
         { label: "Fiches de mission (PDF)", href: "/programmes/fiches-de-mission", note: "Vice-présider un pilier, coordonner une thématique" },
         { label: "Programmes des bailleurs", href: "/bailleurs", note: "Partenaires et possibilités de financement" },

@@ -11,6 +11,7 @@ cases = (
     ('/bibliotheque', 'depot-document'),
     ('/langue', 'mot-nangnda'),
     ('/association/assemblee-generale-2027', 'participation-ag'),
+    ('/debats', 'contribution-debat'),
     ('/', 'lettre-info-pied'),
     ('/en/index', 'lettre-info-pied'),
 )
@@ -52,6 +53,6 @@ with sync_playwright() as p:
         expect(page.locator('[role=status][tabindex="-1"]')).to_be_focused()
         box = page.locator('[role=status][tabindex="-1"]').bounding_box()
         assert box and 0 <= box['y'] and box['y'] + box['height'] <= 844, (path, box)
-    assert len(attempts) == 16
+    assert len(attempts) == 18
     browser.close()
-print('Formulaires : 8 parcours, validation native, erreur avec saisie conservée et confirmation focalisée ; 16 réponses simulées, aucun envoi réel.')
+print('Formulaires : 9 parcours, validation native, erreur avec saisie conservée et confirmation focalisée ; 18 réponses simulées, aucun envoi réel.')

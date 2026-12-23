@@ -618,6 +618,10 @@ def journal_categories(soup_news: BeautifulSoup) -> tuple:
 # que public/__forms.html le garde à chaque import. Les cases à cocher ont chacune
 # leur nom (domaine-*, offre-*) : Netlify ne fusionne pas les valeurs multiples.
 FORMULAIRES_SITE = {
+    # 23/12/2026 : avis sur le débat du mois (/debats)
+    "contribution-debat": (
+        '<form name="contribution-debat"><input type="hidden" name="_honey"><select name="debat"><option value="2027-01">2027-01</option></select><textarea name="avis"></textarea><input type="text" name="nom"><input type="text" name="ville"><input type="checkbox" name="citation"><input type="checkbox" name="consentement"></form>'
+    ),
     # 20/12/2026 : annonce de participation à l'assemblée générale de relance (/association/assemblee-generale-2027)
     "participation-ag": (
         '<form name="participation-ag"><input type="hidden" name="_honey"><input type="text" name="nom"><input type="text" name="ville"><input type="text" name="contact"><select name="participation"><option value="">Choisir</option><option value="Je serai présent·e">Je serai présent·e</option><option value="Je donnerai procuration à un autre membre">Je donnerai procuration à un autre membre</option><option value="Je ne pourrai pas venir">Je ne pourrai pas venir</option></select><input type="text" name="mandataire"><textarea name="question"></textarea><input type="checkbox" name="consentement"></form>'
@@ -814,6 +818,13 @@ UPDATES = [
      'aria-label="Les vingt-trois formulaires du site et le sort de vos données"'),
     ('avec votre nom seulement si vous l’acceptez</td><td>Pas encore fixée\xa0: vous pouvez demander à tout moment que ces données soient effacées</td></tr></tbody>',
      'avec votre nom seulement si vous l’acceptez</td><td>Pas encore fixée\xa0: vous pouvez demander à tout moment que ces données soient effacées</td></tr><tr><th scope="row"><a href="/association/assemblee-generale-2027">Participation à l’assemblée générale</a><span class="notice-page">Assemblée générale 2027</span></th><td>Nom, ville et pays, contact, présence, procuration ou empêchement, nom du mandataire envisagé, question</td><td>Préparer l’assemblée générale de relance (salle, quorum, procurations) ; consulté par le bureau, jamais publié</td><td>Jusqu’à la clôture de l’assemblée générale et de son procès-verbal, puis effacées</td></tr></tbody>'),
+    # 23/12/2026 : vingt-quatrième formulaire, l'avis sur le débat du mois (/debats)
+    ('Le site compte vingt-trois formulaires',
+     'Le site compte vingt-quatre formulaires'),
+    ('aria-label="Les vingt-trois formulaires du site et le sort de vos données"',
+     'aria-label="Les vingt-quatre formulaires du site et le sort de vos données"'),
+    ('<td>Jusqu’à la clôture de l’assemblée générale et de son procès-verbal, puis effacées</td></tr></tbody>',
+     '<td>Jusqu’à la clôture de l’assemblée générale et de son procès-verbal, puis effacées</td></tr><tr><th scope="row"><a href="/debats">Avis sur le débat du mois</a><span class="notice-page">Le débat du mois</span></th><td>Débat choisi, avis, nom, ville et accord de citation (facultatifs)</td><td>Préparer la synthèse du débat par la coordination de la thématique ; un avis n’est cité que sans nom et avec accord</td><td>Jusqu’à la publication de la synthèse du mois, puis effacées</td></tr></tbody>'),
 ]
 
 
