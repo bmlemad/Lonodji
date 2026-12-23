@@ -21,7 +21,7 @@ export default function DossierCommune() {
   return (
     <main id="main-content" className="dossier-print">
       <header className="dp-tete">
-        <img src="/icones/logo-motif-verre.svg" alt="" width={46} height={52} />
+        <img src="/icones/logo-motif-verre.svg" alt="" width={52} height={52} />
         <div>
           <p className="dp-org"><b>ADEB LONODJI</b> — Association de Développement et d’Entraide de Bédjondo</p>
           <p className="dp-sous">Bédjondo · Mandoul Occidental · Tchad · lonodji.org</p>
