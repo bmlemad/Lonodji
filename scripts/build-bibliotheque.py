@@ -48,6 +48,14 @@ CHERCHEURS = [
 INLINE = re.compile(r"</?(?:a|abbr|b|cite|em|i|q|small|span|strong|sub|sup)\b[^>]*>")
 
 
+
+def couper(t: str, n: int) -> str:
+    """Relecture du 25/12/2026 : un résumé coupé ne s'arrête plus au milieu d'un mot (« toujou… »)."""
+    if len(t) <= n:
+        return t
+    c = t[: n - 1]
+    return c[: c.rfind(" ")].rstrip(",;:—– ") + "…"
+
 def plain(html: str) -> str:
     t = re.sub(r"<[^>]+>", " ", INLINE.sub("", html))
     return re.sub(r"\s+", " ", unescape(t)).strip()
@@ -76,7 +84,7 @@ def main() -> None:
         rubrique = next((r[0] for r in RUBRIQUES if typ in r[2]), "archives")
         references.append({
             "id": sid, "cat": cat, "type": typ, "rubrique": rubrique, "titre": titre, "auteurs": auteurs, "meta": meta,
-            "resume": resume[:320] + ("…" if len(resume) > 320 else ""), "liens": liens[:2], "route": f"/patrimoine/base-de-recherche#{sid}",
+            "resume": couper(resume, 320), "liens": liens[:2], "route": f"/patrimoine/base-de-recherche#{sid}",
         })
 
     chercheurs = []

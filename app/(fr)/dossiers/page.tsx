@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/lien";
 import { PageHeader } from "@/components/blocks";
-import { getIndex, ogFor } from "@/lib/content";
+import { getIndex, metaDescription, ogFor } from "@/lib/content";
 import Partager from "@/components/partager";
 import { jsonLd, webPageSchema } from "@/lib/schema";
 
@@ -41,7 +41,7 @@ export default function Dossiers() {
           <p className="eyebrow">{title}</p>
           <div className="link-list">
             {slugs.map((s) => bySlug.get(s)).filter(Boolean).map((p) => (
-              <Link key={p!.slug} href={p!.route}><small>{p!.eyebrow}</small><strong>{p!.title}</strong><span>{p!.lede.length > 180 ? p!.lede.slice(0, 177).trimEnd() + "…" : p!.lede}</span></Link>
+              <Link key={p!.slug} href={p!.route}><small>{p!.eyebrow}</small><strong>{p!.title}</strong><span>{metaDescription(p!.lede, 180)}</span></Link>
             ))}
           </div>
         </section>

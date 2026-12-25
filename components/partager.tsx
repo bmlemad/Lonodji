@@ -107,7 +107,7 @@ export function FeuillePartage() {
       const h1 = (document.querySelector("main h1") as HTMLElement | null)?.innerText.replace(/\s+/g, " ").trim();
       const titre = h1 || document.title.replace(/\s+[—·|-]\s+ADEB LONODJI.*$/, "");
       const texte = (document.querySelector('meta[name="description"]') as HTMLMetaElement | null)?.content || "";
-      setPage({ titre, texte: texte.length > 160 ? texte.slice(0, 157).trimEnd() + "…" : texte, url: location.origin + location.pathname, lang });
+      setPage({ titre, texte: texte.length > 160 ? texte.slice(0, 157).replace(/\s+\S*$/, "").replace(/[,;:—–\s]+$/, "") + "…" : texte, url: location.origin + location.pathname, lang });
       setOuverte(true);
     };
     window.addEventListener("lonodji:partager", ouvrir);

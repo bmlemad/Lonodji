@@ -62,6 +62,7 @@ export default function Home() {
     { date: "2026-11-17", ...jourMois("2026-11-17"), quoi: "Projets de statuts et de règlement intérieur", href: "/odeb/feuille-de-route#calendrier-bureau" },
     { date: "2027-01-30", ...jourMois("2027-01-30"), quoi: "Assemblée générale de relance · CFOD, N’Djamena, 10 h 30", href: "/association/assemblee-generale-2027" },
     ...(mag ? [{ date: "2027-01-01", jour: "Janv.", mois: "2027", quoi: `Magazine Lonodji n° ${mag.numero + 1}`, href: "/magazine" }] : []),
+    { date: "2027-01-02", jour: "Janv.", mois: "2027", quoi: "Débat du mois : quelle gouvernance pour l’association ?", href: "/debats" },
   ].sort((a, b) => a.date.localeCompare(b.date));
 
   return (
@@ -95,7 +96,7 @@ export default function Home() {
       <section className="acc-section acc-moment" aria-labelledby="moment-title">
         <div className="acc-tete">
           <h2 id="moment-title">En ce moment</h2>
-          <p><Link href="/association/election-vice-presidences">{enLettres(el.poles.length, true)} vice-présidences</Link> : vote prévu le <time dateTime={vote.date}>{dateFr(vote.date, false)}</time>. <Link href="/participer/recensement">Recensement des membres</Link> : échéance du <time dateTime={RECENSEMENT_ECHEANCE}>{dateFr(RECENSEMENT_ECHEANCE, false)}</time>.</p>
+          <p><Link href="/association/assemblee-generale-2027">Assemblée générale de relance</Link> : samedi 30 janvier 2027, 10 h 30, au CFOD (N’Djamena). <Link href="/debats">Le débat du mois</Link> : un thème de développement à discuter chaque mois de 2027.</p>
         </div>
         <EnCeMoment etapes={etapes} />
         <div className="acc-actualites">

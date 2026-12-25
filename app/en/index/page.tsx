@@ -90,7 +90,7 @@ export default function HomeEn() {
       </nav>
 
       <section className="acc-section acc-moment" aria-labelledby="moment-title">
-        <div className="acc-tete"><h2 id="moment-title">Right now</h2><p><Link href="/en/election">{inWordsEn(el.poles.length, true)} pillar vice-presidencies</Link>: vote scheduled for <time dateTime={vote.date}>{dateEn(vote.date, false)}</time>. <Link href="/participer/recensement" hrefLang="fr">Member census (French)</Link>: deadline of <time dateTime={RECENSEMENT_ECHEANCE}>{dateEn(RECENSEMENT_ECHEANCE, false)}</time>.</p></div>
+        <div className="acc-tete"><h2 id="moment-title">Right now</h2><p><Link href="/association/assemblee-generale-2027" hrefLang="fr">Relaunch general assembly</Link>: Saturday 30 January 2027, 10:30 am, at CFOD (N’Djamena). <Link href="/debats" hrefLang="fr">Monthly debate</Link>: one development theme to discuss each month of 2027 (in French).</p></div>
         <EnCeMoment etapes={etapes} prochaine="Next step" calendrier="View the full calendar" />
         <div className="acc-actualites">
           {dernier ? <div className="acc-derniere" lang="fr"><small lang="en">Latest news · in French</small><ArticleCard a={dernier} /><Link className="acc-lien-direct" href="/journal" hrefLang="fr" lang="en">All news (French)</Link></div> : null}

@@ -32,7 +32,7 @@ export default function SectionRail() {
       const cle = brut.toLowerCase();
       if (vus.has(cle)) continue;
       vus.add(cle);
-      trouves.push({ id: sec.id, label: brut.length > 34 ? brut.slice(0, 33).trimEnd() + "…" : brut });
+      trouves.push({ id: sec.id, label: brut.length > 34 ? brut.slice(0, 33).replace(/\s+\S*$/, "").replace(/[,;:—–\s]+$/, "") + "…" : brut });
     }
     if (trouves.length < 3) return;
     setItems(trouves.slice(0, 10));
